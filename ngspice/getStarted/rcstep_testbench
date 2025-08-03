@@ -1,0 +1,7 @@
+TITLE: RC Step input testbench
+
+.PARAM vdd_var=1
+
+**Netlist
+R1  vin	  vout  1k
+C1  vout  GND   
